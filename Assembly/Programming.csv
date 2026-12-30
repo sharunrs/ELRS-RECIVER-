@@ -1,0 +1,7 @@
+Order from G,Pad,Net,Programmer side,X mm from left,Y mm above bottom,Pad diameter mm
+1,TP3,GND,Common ground,10.30,10.59,0.80
+2,TP1,BOOT,GPIO0 to ground during reset,10.30,9.32,0.80
+3,TP4,+3V3,Regulated 3.3 V from one source,10.30,8.05,0.80
+4,TP2,ESP_RST,Pull low momentarily then release,10.30,6.78,0.80
+5,TP5,TX_OUT,Adapter RX,10.30,5.51,0.80
+6,TP6,RX_IN,Adapter TX,10.30,4.24,0.80

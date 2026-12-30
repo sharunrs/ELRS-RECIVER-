@@ -1,0 +1,7 @@
+#VRML V2.0 utf8
+Transform { translation 0.0 0.0 0.0826771653543307 children [ Shape { appearance Appearance { material Material { diffuseColor .88 .87 .76 } } geometry Box { size 0.3858267716535433 0.1889763779527559 0.14173228346456693 } } ] }
+Transform { translation -0.16456692913385826 0.0 0.0826771653543307 children [ Shape { appearance Appearance { material Material { diffuseColor .59 .62 .65 } } geometry Box { size 0.07086614173228346 0.19685039370078738 0.15354330708661418 } } ] }
+Transform { translation 0.0 -0.07874015748031496 0.0826771653543307 children [ Shape { appearance Appearance { material Material { diffuseColor .59 .62 .65 } } geometry Box { size 0.09842519685039369 0.04330708661417323 0.15354330708661418 } } ] }
+Transform { translation 0.16456692913385826 0.0 0.0826771653543307 children [ Shape { appearance Appearance { material Material { diffuseColor .59 .62 .65 } } geometry Box { size 0.07086614173228346 0.19685039370078738 0.15354330708661418 } } ] }
+Transform { translation 0.0 0.07874015748031496 0.0826771653543307 children [ Shape { appearance Appearance { material Material { diffuseColor .59 .62 .65 } } geometry Box { size 0.09842519685039369 0.04330708661417323 0.15354330708661418 } } ] }
+Transform { translation -0.07480314960629922 0.0 0.15748031496062992 children [ Shape { appearance Appearance { material Material { diffuseColor .8 .1 .05 } } geometry Box { size 0.0826771653543307 0.07086614173228346 0.003937007874015748 } } ] }

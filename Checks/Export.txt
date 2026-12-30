@@ -1,0 +1,15 @@
+KiCad 10.0.1   /   A05   /   Export checks
+
+39 footprints, all on the front. 137 numbered pads match Connections.csv in both the board and exported IPC-D-356.
+31 top placements match front paste component references. No rear assembly.
+11.00 x 19.44 mm Gerber outline. Projected area 201.68 mm² before holes.
+61 plated vias at 0.20 mm drill. Four 0.80 mm castellations on Y=0 at 2.54 mm pitch.
+All four edge pads found on both copper and mask Gerbers. Four 1.00 mm full holes present directly above them at Y=2.54 mm on both copper and mask layers.
+All six TP centers present in front copper and mask exports.
+
+Weight estimate for the bare PCB only
+Assume 0.53 mm laminate at 1.85 mg/mm³ and 35 µm finished copper per side at 8.96 mg/mm³.
+Approximate copper areas in mm², front and back 130.36 156.66
+Laminate plus planar copper, mg 281.8
+Excludes barrel plating, fill, mask, finish, ink, solder, all components, antenna and attachment. Verify by weighing a finished prototype.
+J2 top housing keepout passes. Ground plane present on the bottom beneath the socket. Connector center at X 8.65 / Y 17.17 mm from lower left.

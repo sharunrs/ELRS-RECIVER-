@@ -1,0 +1,1365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/sharunrinesh/Documents/ChatGPT/transmitter/Butterfly-A05/Butterfly.kicad_sch</source>
+    <date>2026-12-30T09:54:44</date>
+    <tool>Eeschema 10.0.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Butterfly | 2.4 GHz ExpressLRS receiver</title>
+        <company/>
+        <rev>A05</rev>
+        <date/>
+        <source>Butterfly.kicad_sch</source>
+        <comment number="1" value="ESP8285N08 + SX1280IMLTRT   /   I-PEX MHF I"/>
+        <comment number="2" value="Prototype   |   3.3 V supply   |   UART service"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>10u</value>
+      <footprint>Butterfly:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e2314d0-e327-5705-bb63-715f656fb639</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2789969e-3ff7-569f-9437-54a256b46af0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7c8083f9-5eac-5408-8e40-e54aebd5af39</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>30fb6432-cbdd-5882-a81d-00af924c5b6c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>10n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>67d85bde-123a-5515-a7e7-fa0e71e37a7a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>10n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0fc97d9b-2b15-5de6-90ac-43e30d6e5736</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>470n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f445b38-7b8f-537a-9b25-8bb8bca2b78a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fedd9f0c-a9c6-50c6-94e8-efd22414fcbb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4bad3352-20be-52e4-a6f6-e3fca797c000</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ee043b41-c830-5656-a7fd-d3e5540335ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>61742038-8c56-5c87-a380-ff1352af0261</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>53a0fc9a-cd58-5cbb-9485-efa625804755</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>100n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>75ef6f0b-be94-5990-a43c-8ee1e47acd37</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>100n</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>338b390e-33c7-5f03-aa8e-6e23d4954a89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>10p</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af59e812-5460-5dd6-958d-edd9ae1d8ffb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>12p</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9735cb98-494f-54e8-b300-a6d908aea0d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>12p</value>
+      <footprint>Butterfly:C_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:C_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3193a190-b089-581c-ad3c-c5c0eb847d25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>2450FM07D0034T</value>
+      <footprint>Butterfly:2450FM07D0034</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:2450FM07D0034</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="Johanson_2450" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96b5048c-d571-5aaa-98c1-116199da68a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>CRSF</value>
+      <footprint>Butterfly:Castellations</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:Castellations</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="Castellations" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e517cd32-e96c-57fb-a5d1-b2c78f961a08</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>20279-001E-03</value>
+      <footprint>Butterfly:IPEX_MHF_I_20279</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:IPEX_MHF_I_20279</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="IPEX_MHF_I" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f85bb047-a03b-5792-a9d9-d92ff6d228ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>CRSF</value>
+      <footprint>Butterfly:PTH_1x04_2.54</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:PTH_1x04_2.54</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="PlatedHoles" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9303a0da-5b56-5801-bfd2-020c31985dd7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>Butterfly:R_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:R_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b35d68a-a2be-575f-ac58-959937bbe924</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>Butterfly:R_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:R_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>891ad8bd-5d1d-5115-aebc-5b608c531550</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <footprint>Butterfly:R_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:R_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>beeab421-6bd8-5c08-a40a-cbc32eba10e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k</value>
+      <footprint>Butterfly:R_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:R_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d5f0f30-be4b-594e-95d8-ce9ae6333e9d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>Butterfly:R_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:R_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1b3b0022-5a81-5f23-9192-0b142d9e3466</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k</value>
+      <footprint>Butterfly:R_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:R_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2ff128f3-a434-5949-b62a-badc25cca9ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>12k</value>
+      <footprint>Butterfly:R_0201_0603Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:R_0201_0603Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e3eb2277-c334-5563-b5f0-6dfd2da731ed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>49R9</value>
+      <footprint>Butterfly:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ce059bc1-2337-561c-a38d-b861e1821062</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>TP</value>
+      <footprint>Butterfly:Pogo</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:Pogo</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="TestPad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>283f8e52-de32-5356-b2c6-b233494ad4bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>TP</value>
+      <footprint>Butterfly:Pogo</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:Pogo</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="TestPad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>67eab058-382b-521e-b68b-4d66ac00f516</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>TP</value>
+      <footprint>Butterfly:Pogo</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:Pogo</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="TestPad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>93620719-c9f7-5bdb-bdff-75e35a3709f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>TP</value>
+      <footprint>Butterfly:Pogo</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:Pogo</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="TestPad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7f0ac87-d6c0-5cdf-812e-acd446362c68</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>TP</value>
+      <footprint>Butterfly:Pogo</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:Pogo</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="TestPad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b9979c6d-2f35-5265-bd40-04eeb2dcfd42</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>TP</value>
+      <footprint>Butterfly:Pogo</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:Pogo</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="TestPad" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>097d4be7-0884-5cc8-8feb-53a2692d17a0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ESP8285N08</value>
+      <footprint>Butterfly:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="ESP8285N08" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>30d65e2a-5436-5ced-a71b-bbd4143b57ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="11"/>
+            <pin num="17"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="33"/>
+            <pin num="7"/>
+            <pin num="32"/>
+            <pin num="15"/>
+            <pin num="31"/>
+            <pin num="2"/>
+            <pin num="28"/>
+            <pin num="27"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="9"/>
+            <pin num="12"/>
+            <pin num="10"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="24"/>
+            <pin num="16"/>
+            <pin num="26"/>
+            <pin num="25"/>
+            <pin num="8"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>SX1280IMLTRT</value>
+      <footprint>Butterfly:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="SX1280IMLTRT" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fc78d85c-edea-5c5b-adea-807dbf0ca080</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="19"/>
+            <pin num="3"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="15"/>
+            <pin num="2"/>
+            <pin num="12"/>
+            <pin num="14"/>
+            <pin num="22"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="13"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Y1">
+      <value>52MHz</value>
+      <footprint>Butterfly:Crystal_SMD_2016-4Pin_2.0x1.6mm_Y1</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:Crystal_SMD_2016-4Pin_2.0x1.6mm_Y1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="Crystal_4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb47597f-2027-5c5c-a0a6-b951501b6834</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Y2">
+      <value>26MHz</value>
+      <footprint>Butterfly:Crystal_SMD_2016-4Pin_2.0x1.6mm_Y2</footprint>
+      <fields>
+        <field name="Footprint">Butterfly:Crystal_SMD_2016-4Pin_2.0x1.6mm_Y2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Butterfly" part="Crystal_4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Butterfly.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6ac4c12f-ffc2-5125-b1e4-7754ec4bb158</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Butterfly" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Butterfly" part="Castellations">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Castellations</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_out"/>
+        <pin num="2" name="3V3" type="power_out"/>
+        <pin num="3" name="TX" type="passive"/>
+        <pin num="4" name="RX" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Butterfly" part="Crystal_4">
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">Crystal_4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="CASE" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="CASE" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Butterfly" part="ESP8285N08">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP8285N08</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDDA" type="power_in"/>
+        <pin num="2" name="LNA" type="passive"/>
+        <pin num="3" name="VDD3P3" type="power_in"/>
+        <pin num="4" name="VDD3P3" type="power_in"/>
+        <pin num="5" name="VDD_RTC" type="passive"/>
+        <pin num="6" name="TOUT" type="passive"/>
+        <pin num="7" name="CHIP_EN" type="input"/>
+        <pin num="8" name="GPIO16" type="passive"/>
+        <pin num="9" name="GPIO14" type="output"/>
+        <pin num="10" name="GPIO12" type="input"/>
+        <pin num="11" name="VDDPST" type="power_in"/>
+        <pin num="12" name="GPIO13" type="output"/>
+        <pin num="13" name="GPIO15" type="output"/>
+        <pin num="14" name="GPIO2" type="output"/>
+        <pin num="15" name="GPIO0" type="passive"/>
+        <pin num="16" name="GPIO4" type="input"/>
+        <pin num="17" name="VDDPST" type="power_in"/>
+        <pin num="18" name="SD_D2_FLASH" type="passive"/>
+        <pin num="19" name="SD_D3_FLASH" type="passive"/>
+        <pin num="20" name="SD_CMD_FLASH" type="passive"/>
+        <pin num="21" name="SD_CLK_FLASH" type="passive"/>
+        <pin num="22" name="SD_D0_FLASH" type="passive"/>
+        <pin num="23" name="SD_D1_FLASH" type="passive"/>
+        <pin num="24" name="GPIO5" type="input"/>
+        <pin num="25" name="U0RXD" type="input"/>
+        <pin num="26" name="U0TXD" type="output"/>
+        <pin num="27" name="XTAL_OUT" type="output"/>
+        <pin num="28" name="XTAL_IN" type="input"/>
+        <pin num="29" name="VDDD" type="power_in"/>
+        <pin num="30" name="VDDA" type="power_in"/>
+        <pin num="31" name="RES12K" type="passive"/>
+        <pin num="32" name="EXT_RSTB" type="input"/>
+        <pin num="33" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Butterfly" part="IPEX_MHF_I">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">IPEX_MHF_I</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RF" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Butterfly" part="Johanson_2450">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Johanson_2450</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="OUT" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Butterfly" part="PlatedHoles">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">PlatedHoles</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="3V3" type="passive"/>
+        <pin num="3" name="TX" type="passive"/>
+        <pin num="4" name="RX" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Butterfly" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Butterfly" part="SX1280IMLTRT">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SX1280IMLTRT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VR_PA" type="passive"/>
+        <pin num="2" name="VDD_IN" type="power_in"/>
+        <pin num="3" name="NRESET" type="input"/>
+        <pin num="4" name="XTA" type="passive"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="XTB" type="passive"/>
+        <pin num="7" name="BUSY" type="output"/>
+        <pin num="8" name="DIO1" type="output"/>
+        <pin num="9" name="DIO2" type="passive"/>
+        <pin num="10" name="DIO3" type="passive"/>
+        <pin num="11" name="VBAT_IO" type="power_in"/>
+        <pin num="12" name="DCC_FB" type="power_out"/>
+        <pin num="13" name="GND" type="power_in"/>
+        <pin num="14" name="DCC_SW" type="passive"/>
+        <pin num="15" name="VBAT" type="power_in"/>
+        <pin num="16" name="MISO_TX" type="output"/>
+        <pin num="17" name="MOSI_RX" type="input"/>
+        <pin num="18" name="SCK_RTSN" type="input"/>
+        <pin num="19" name="NSS_CTS" type="input"/>
+        <pin num="20" name="GND" type="power_in"/>
+        <pin num="21" name="GND" type="power_in"/>
+        <pin num="22" name="RFIO" type="passive"/>
+        <pin num="23" name="GND" type="power_in"/>
+        <pin num="24" name="GND" type="power_in"/>
+        <pin num="25" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Butterfly" part="TestPad">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPad</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Butterfly">
+      <uri>${KIPRJMOD}/Butterfly.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="3V3_2" pintype="power_out"/>
+      <node ref="J3" pin="2" pinfunction="3V3_2" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VDDA_1" pintype="power_in"/>
+      <node ref="U1" pin="11" pinfunction="VDDPST_11" pintype="power_in"/>
+      <node ref="U1" pin="17" pinfunction="VDDPST_17" pintype="power_in"/>
+      <node ref="U1" pin="29" pinfunction="VDDD_29" pintype="power_in"/>
+      <node ref="U1" pin="3" pinfunction="VDD3P3_3" pintype="power_in"/>
+      <node ref="U1" pin="30" pinfunction="VDDA_30" pintype="power_in"/>
+      <node ref="U1" pin="4" pinfunction="VDD3P3_4" pintype="power_in"/>
+      <node ref="U2" pin="11" pinfunction="VBAT_IO_11" pintype="power_in"/>
+      <node ref="U2" pin="15" pinfunction="VBAT_15" pintype="power_in"/>
+    </net>
+    <net code="2" name="ANT50" class="Default">
+      <node ref="F1" pin="3" pinfunction="OUT_3" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="RF_1" pintype="passive"/>
+    </net>
+    <net code="3" name="BIAS" class="Default">
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="RES12K_31" pintype="passive"/>
+    </net>
+    <net code="4" name="BOOT" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="GPIO0_15" pintype="passive"/>
+    </net>
+    <net code="5" name="BUSY" class="Default">
+      <node ref="U1" pin="24" pinfunction="GPIO5_24" pintype="input"/>
+      <node ref="U2" pin="7" pinfunction="BUSY_7" pintype="output"/>
+    </net>
+    <net code="6" name="DIO1" class="Default">
+      <node ref="U1" pin="16" pinfunction="GPIO4_16" pintype="input"/>
+      <node ref="U2" pin="8" pinfunction="DIO1_8" pintype="output"/>
+    </net>
+    <net code="7" name="EN" class="Default">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="CHIP_EN_7" pintype="input"/>
+    </net>
+    <net code="8" name="ESP_RST" class="Default">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="32" pinfunction="EXT_RSTB_32" pintype="input"/>
+    </net>
+    <net code="9" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="F1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="F1" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="GND_1" pintype="power_out"/>
+      <node ref="J2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="TP3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="EP_33" pintype="power_in"/>
+      <node ref="U2" pin="13" pinfunction="GND_13" pintype="power_in"/>
+      <node ref="U2" pin="20" pinfunction="GND_20" pintype="power_in"/>
+      <node ref="U2" pin="21" pinfunction="GND_21" pintype="power_in"/>
+      <node ref="U2" pin="23" pinfunction="GND_23" pintype="power_in"/>
+      <node ref="U2" pin="24" pinfunction="GND_24" pintype="power_in"/>
+      <node ref="U2" pin="25" pinfunction="EP_25" pintype="power_in"/>
+      <node ref="U2" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="Y1" pin="2" pinfunction="CASE_2" pintype="passive"/>
+      <node ref="Y1" pin="4" pinfunction="CASE_4" pintype="passive"/>
+      <node ref="Y2" pin="2" pinfunction="CASE_2" pintype="passive"/>
+      <node ref="Y2" pin="4" pinfunction="CASE_4" pintype="passive"/>
+    </net>
+    <net code="10" name="LOAD" class="Default">
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="MISO" class="Default">
+      <node ref="U1" pin="10" pinfunction="GPIO12_10" pintype="input"/>
+      <node ref="U2" pin="16" pinfunction="MISO_TX_16" pintype="output"/>
+    </net>
+    <net code="12" name="MOSI" class="Default">
+      <node ref="U1" pin="12" pinfunction="GPIO13_12" pintype="output"/>
+      <node ref="U2" pin="17" pinfunction="MOSI_RX_17" pintype="input"/>
+    </net>
+    <net code="13" name="NSS" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="GPIO15_13" pintype="output"/>
+      <node ref="U2" pin="19" pinfunction="NSS_CTS_19" pintype="input"/>
+    </net>
+    <net code="14" name="RFIO" class="Default">
+      <node ref="F1" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="U2" pin="22" pinfunction="RFIO_22" pintype="passive"/>
+    </net>
+    <net code="15" name="RF_RST" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="GPIO2_14" pintype="output"/>
+      <node ref="U2" pin="3" pinfunction="NRESET_3" pintype="input"/>
+    </net>
+    <net code="16" name="RX_IN" class="Default">
+      <node ref="J1" pin="4" pinfunction="RX_4" pintype="passive"/>
+      <node ref="J3" pin="4" pinfunction="RX_4" pintype="passive"/>
+      <node ref="TP6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="U0RXD_25" pintype="input"/>
+    </net>
+    <net code="17" name="SCK" class="Default">
+      <node ref="U1" pin="9" pinfunction="GPIO14_9" pintype="output"/>
+      <node ref="U2" pin="18" pinfunction="SCK_RTSN_18" pintype="input"/>
+    </net>
+    <net code="18" name="TX_OUT" class="Default">
+      <node ref="J1" pin="3" pinfunction="TX_3" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="TX_3" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="TP5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="U0TXD_26" pintype="output"/>
+    </net>
+    <net code="19" name="VREG" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="U2" pin="12" pinfunction="DCC_FB_12" pintype="power_out"/>
+      <node ref="U2" pin="2" pinfunction="VDD_IN_2" pintype="power_in"/>
+    </net>
+    <net code="20" name="VR_PA" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="VR_PA_1" pintype="passive"/>
+    </net>
+    <net code="21" name="WIFI_RF" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="LNA_2" pintype="passive"/>
+    </net>
+    <net code="22" name="XI" class="Default">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="U1" pin="28" pinfunction="XTAL_IN_28" pintype="input"/>
+      <node ref="Y2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="23" name="XO" class="Default">
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="XTAL_OUT_27" pintype="output"/>
+      <node ref="Y2" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="24" name="XTA" class="Default">
+      <node ref="U2" pin="4" pinfunction="XTA_4" pintype="passive"/>
+      <node ref="Y1" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="25" name="XTB" class="Default">
+      <node ref="U2" pin="6" pinfunction="XTB_6" pintype="passive"/>
+      <node ref="Y1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="26" name="unconnected-(U1-GPIO16-Pad8)" class="Default">
+      <node ref="U1" pin="8" pinfunction="GPIO16_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="27" name="unconnected-(U1-SD_CLK_FLASH-Pad21)" class="Default">
+      <node ref="U1" pin="21" pinfunction="SD_CLK_FLASH_21" pintype="passive+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(U1-SD_CMD_FLASH-Pad20)" class="Default">
+      <node ref="U1" pin="20" pinfunction="SD_CMD_FLASH_20" pintype="passive+no_connect"/>
+    </net>
+    <net code="29" name="unconnected-(U1-SD_D0_FLASH-Pad22)" class="Default">
+      <node ref="U1" pin="22" pinfunction="SD_D0_FLASH_22" pintype="passive+no_connect"/>
+    </net>
+    <net code="30" name="unconnected-(U1-SD_D1_FLASH-Pad23)" class="Default">
+      <node ref="U1" pin="23" pinfunction="SD_D1_FLASH_23" pintype="passive+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(U1-SD_D2_FLASH-Pad18)" class="Default">
+      <node ref="U1" pin="18" pinfunction="SD_D2_FLASH_18" pintype="passive+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(U1-SD_D3_FLASH-Pad19)" class="Default">
+      <node ref="U1" pin="19" pinfunction="SD_D3_FLASH_19" pintype="passive+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(U1-TOUT-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="TOUT_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(U1-VDD_RTC-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="VDD_RTC_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(U2-DCC_SW-Pad14)" class="Default">
+      <node ref="U2" pin="14" pinfunction="DCC_SW_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(U2-DIO2-Pad9)" class="Default">
+      <node ref="U2" pin="9" pinfunction="DIO2_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(U2-DIO3-Pad10)" class="Default">
+      <node ref="U2" pin="10" pinfunction="DIO3_10" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

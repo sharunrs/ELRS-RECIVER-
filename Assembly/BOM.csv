@@ -1,0 +1,16 @@
+References,Qty,Value or part,Package (imperial),Selection / notes
+U1,1,ESP8285N08,QFN32 5x5 EP3.7,Espressif 1 MB embedded flash / check availability before committing
+U2,1,SX1280IMLTRT,QFN24 4x4 EP2.7,Semtech / exposed pad grounded
+F1,1,2450FM07D0034T,1.0x0.5 mm 4 terminals,Johanson / red mark toward U2
+Y1,1,FW520WFMT1,2016 4-pad 2.0x1.6 mm,Diodes 52 MHz / use FW package for A05
+Y2,1,XRCGB26M000F1S1BR0,2016 4-pad 2.0x1.6 mm,Murata 26 MHz CL 8 pF
+C1,1,10 uF 10 V X5R,0402,Murata GRM155R61A106ME44 series / verify effective capacitance at 3.3 V
+C2 C3 C4 C8 C9 C10 C11 C12 C13 C14,10,100 nF 10 V X5R,0201,Murata GRM033R61A104KE15D
+C5 C6,2,10 nF 10 V X7R or X5R,0201,VR_PA and VREG bypass
+C7,1,470 nF 10 V X5R,0201,TDK C0603X5R1A474MT00NE
+C15,1,10 pF C0G 5% 16 V or above,0201,DC block for provisional Wi-Fi termination
+C16 C17,2,12 pF C0G 2% 16 V or above,0201,Starting values for Y2 / check frequency
+R1 R2 R3 R4 R5 R6,6,10 kohm 1%,0201,Boot straps and bias
+R7,1,12 kohm 1%,0201,ESP8285 RES12K
+R8,1,49.9 ohm 1% 0.25 W,0603,Panasonic ERJ-UP3F49R9V / validate RF load and temperature
+J2,1,20279-001E-03,I-PEX MHF I 3-pad,50 ohm receptacle / attach 2.4 GHz antenna with matching MHF I plug
